@@ -5,7 +5,6 @@ Engineer on [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) ([MiniMax
 ## What I build
 
 - **[MiniMax Code](https://github.com/MiniMax-AI/minimax-code)**: an open-source coding agent for desktop and terminal, powered by MiniMax. I build the agent harness and Bunny coordinator on it.
-- **[mcode-awesome-demo](https://github.com/coder-xieshijie/mcode-awesome-demo)**: playable games, interactive 3D scenes, and creative experiments built with MiniMax Code — each recorded with its prompt, process, artifact, and demo video.
 - **[mcode-plugins](https://github.com/coder-xieshijie/mcode-plugins)**: appearance plugins for MCode: 9 preset themes, an octopus-girl boot animation with wallpapers, and a converter that turns DeepSeek Harness plugins into MCode appearance plugins.
 
 ## Skills
