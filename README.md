@@ -17,15 +17,15 @@ Engineer on [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) ([MiniMax
 
 ## Writing
 
-- [MiniMax Bunny: Scaling Intelligent Leverage Under Human Attention Constraints](https://x.com/world_0618/status/2131023057221521632) (on X)
-- [How to Hand Work to Agents](https://x.com/world_0618/status/2115763149056225466) (on X)
-- [Stronger models, leaner prompts](https://x.com/world_0618/status/2111077004120600656) (on X)
-- [Why I abandoned my own multi-agent orchestrator](https://x.com/world_0618/status/2109947422201786784) (on X)
-- [I stopped babysitting my coding agents. Here's the workflow.](https://x.com/world_0618/status/2107848503305113972) (on X)
+- [MiniMax Bunny: Scaling Intelligent Leverage Under Human Attention Constraints](https://x.com/Shijie_MiniMax/status/2131023057221521632) (on X)
+- [How to Hand Work to Agents](https://x.com/Shijie_MiniMax/status/2115763149056225466) (on X)
+- [Stronger models, leaner prompts](https://x.com/Shijie_MiniMax/status/2111077004120600656) (on X)
+- [Why I abandoned my own multi-agent orchestrator](https://x.com/Shijie_MiniMax/status/2109947422201786784) (on X)
+- [I stopped babysitting my coding agents. Here's the workflow.](https://x.com/Shijie_MiniMax/status/2107848503305113972) (on X)
 
 ## Find me
 
-- X: [@world_0618](https://x.com/world_0618)
+- X: [@Shijie_MiniMax](https://x.com/Shijie_MiniMax)
 - Website: [xieshijie.cn/en](https://xieshijie.cn/en/)
 
 中文内容在 [xieshijie.cn](https://xieshijie.cn/)、公众号「AI游民谢世杰」和小红书 `coder_world`。
